@@ -52,7 +52,8 @@
 // }
 
 import SeekerV2 from './components/Accordion project/SeekerV2'
+import ColorProject from './components/Color project/index'
 import Index from './components/Color project/index'
 export default function App (){
-  return (<><SeekerV2/></>)
+  return (<><ColorProject/></>)
 }
